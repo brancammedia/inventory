@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T20:47:50.467878+00:00",
-  "updated_at_formatted": "November 29, 2026 at 03:47 PM EST",
+  "updated_at": "2026-12-01T02:57:20.109872+00:00",
+  "updated_at_formatted": "November 30, 2026 at 09:57 PM EST",
   "tabs": {
     "inventory": {
       "name": "Inventory List",
@@ -4850,34 +4850,6 @@
           "notes": "Factory-installed 15W Battery"
         },
         {
-          "sku": "PT-LS-HO-4F-3CP",
-          "description": "Strip Light",
-          "wattage": "44/60/80W",
-          "category": "Strip Light",
-          "subcategory": "High Output",
-          "ontario": 0,
-          "louisville": 2,
-          "phoenix": 0,
-          "dallas": 26,
-          "chicago": 0,
-          "total": 28,
-          "notes": ""
-        },
-        {
-          "sku": "PT-LS-HO-8F-3CP",
-          "description": "Strip Light",
-          "wattage": "112/126/142W",
-          "category": "Strip Light",
-          "subcategory": "High Output",
-          "ontario": 0,
-          "louisville": 0,
-          "phoenix": 0,
-          "dallas": 29,
-          "chicago": 0,
-          "total": 29,
-          "notes": "ETA July"
-        },
-        {
           "sku": "PT-LS-HO-4F-68-5C4P",
           "description": "Strip Light",
           "wattage": "40/47/53/68W",
@@ -7622,7 +7594,7 @@
           "notes": ""
         }
       ],
-      "count": 544
+      "count": 542
     }
   }
 }
