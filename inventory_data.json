@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T03:55:58.967453+00:00",
-  "updated_at_formatted": "December 13, 2026 at 10:55 PM EST",
+  "updated_at": "2026-12-15T10:15:17.193675+00:00",
+  "updated_at_formatted": "December 15, 2026 at 05:15 AM EST",
   "tabs": {
     "inventory": {
       "name": "Inventory List",
@@ -2859,6 +2859,34 @@
           "dallas": 0,
           "chicago": 0,
           "total": 250,
+          "notes": ""
+        },
+        {
+          "sku": "TRS-CDL-B-4I-WT",
+          "description": "Square Trims for Commercial Downlight",
+          "wattage": "N/A",
+          "category": "Downlights",
+          "subcategory": "CDL Trims",
+          "ontario": 0,
+          "louisville": 0,
+          "phoenix": 0,
+          "dallas": 0,
+          "chicago": 0,
+          "total": 0,
+          "notes": ""
+        },
+        {
+          "sku": "TRS-CDL-B-6I-WT",
+          "description": "Square Trims for Commercial Downlight",
+          "wattage": "N/A",
+          "category": "Downlights",
+          "subcategory": "CDL Trims",
+          "ontario": 500,
+          "louisville": 0,
+          "phoenix": 0,
+          "dallas": 0,
+          "chicago": 0,
+          "total": 500,
           "notes": ""
         },
         {
@@ -7692,7 +7720,7 @@
           "notes": ""
         }
       ],
-      "count": 549
+      "count": 551
     }
   }
 }
