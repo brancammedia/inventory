@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:15:17.193675+00:00",
-  "updated_at_formatted": "December 15, 2026 at 05:15 AM EST",
+  "updated_at": "2026-12-16T06:03:51.488569+00:00",
+  "updated_at_formatted": "December 16, 2026 at 01:03 AM EST",
   "tabs": {
     "inventory": {
       "name": "Inventory List",
@@ -25,12 +25,12 @@
           "wattage": "100/120/150",
           "category": "Area Light",
           "subcategory": "Area Light Fixtures",
-          "ontario": 305,
+          "ontario": 304,
           "louisville": 1,
           "phoenix": 0,
           "dallas": 20,
           "chicago": 24,
-          "total": 350,
+          "total": 349,
           "notes": ""
         },
         {
@@ -81,12 +81,12 @@
           "wattage": "100/120/150",
           "category": "Area Light",
           "subcategory": "Area Light Econ",
-          "ontario": 345,
+          "ontario": 341,
           "louisville": 0,
           "phoenix": 29,
           "dallas": 0,
           "chicago": 0,
-          "total": 374,
+          "total": 370,
           "notes": ""
         },
         {
@@ -263,12 +263,12 @@
           "wattage": "N/A",
           "category": "Area Light",
           "subcategory": "Area Light Mounting",
-          "ontario": 284,
+          "ontario": 280,
           "louisville": 6,
           "phoenix": 22,
           "dallas": 6,
           "chicago": 0,
-          "total": 318,
+          "total": 314,
           "notes": ""
         },
         {
@@ -291,12 +291,12 @@
           "wattage": "N/A",
           "category": "Area Light",
           "subcategory": "Area Light Mounting",
-          "ontario": 222,
+          "ontario": 221,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 44,
-          "total": 266,
+          "total": 265,
           "notes": ""
         },
         {
@@ -1299,12 +1299,12 @@
           "wattage": "6/8/10",
           "category": "Downlights",
           "subcategory": "5C3P Retrofit Downlight",
-          "ontario": 2538,
+          "ontario": 2418,
           "louisville": 120,
           "phoenix": 189,
           "dallas": 100,
           "chicago": 0,
-          "total": 2947,
+          "total": 2827,
           "notes": ""
         },
         {
@@ -1313,12 +1313,12 @@
           "wattage": "7/10/14",
           "category": "Downlights",
           "subcategory": "5C3P Retrofit Downlight",
-          "ontario": 8566,
+          "ontario": 8370,
           "louisville": 159,
-          "phoenix": 200,
+          "phoenix": 72,
           "dallas": 1476,
           "chicago": 0,
-          "total": 10401,
+          "total": 10077,
           "notes": ""
         },
         {
@@ -1327,12 +1327,12 @@
           "wattage": "7/10/14",
           "category": "Downlights",
           "subcategory": "5C3P Retrofit Downlight",
-          "ontario": 1484,
+          "ontario": 1425,
           "louisville": 129,
           "phoenix": 8,
           "dallas": 490,
           "chicago": 0,
-          "total": 2111,
+          "total": 2052,
           "notes": ""
         },
         {
@@ -1397,12 +1397,12 @@
           "wattage": "10",
           "category": "Downlights",
           "subcategory": "Retrofit Downlight Canless",
-          "ontario": 500,
+          "ontario": 498,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 500,
+          "total": 498,
           "notes": ""
         },
         {
@@ -1411,12 +1411,12 @@
           "wattage": "15",
           "category": "Downlights",
           "subcategory": "Retrofit Downlight Canless",
-          "ontario": 519,
+          "ontario": 518,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 48,
           "chicago": 0,
-          "total": 567,
+          "total": 566,
           "notes": ""
         },
         {
@@ -2013,12 +2013,12 @@
           "wattage": "7",
           "category": "Downlights",
           "subcategory": "Disk Light: 3rd Generation",
-          "ontario": 1673,
+          "ontario": 1653,
           "louisville": 0,
           "phoenix": 25,
           "dallas": 0,
           "chicago": 0,
-          "total": 1698,
+          "total": 1678,
           "notes": ""
         },
         {
@@ -2601,12 +2601,12 @@
           "wattage": "12/17/22",
           "category": "Downlights",
           "subcategory": "CDL3-Baffled",
-          "ontario": 1425,
+          "ontario": 1328,
           "louisville": 190,
           "phoenix": 500,
           "dallas": 0,
           "chicago": 0,
-          "total": 2115,
+          "total": 2018,
           "notes": ""
         },
         {
@@ -3203,12 +3203,12 @@
           "wattage": "100/120/150",
           "category": "Linear High Bay",
           "subcategory": "Linear High Bay",
-          "ontario": 165,
+          "ontario": 153,
           "louisville": 151,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 316,
+          "total": 304,
           "notes": ""
         },
         {
@@ -3259,12 +3259,12 @@
           "wattage": "130/170/215",
           "category": "Linear High Bay",
           "subcategory": "Linear High Bay",
-          "ontario": 632,
+          "ontario": 622,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 632,
+          "total": 622,
           "notes": ""
         },
         {
@@ -3525,12 +3525,12 @@
           "wattage": "135/155/185",
           "category": "Linear High Bay",
           "subcategory": "Twin Lens Linear High Bay",
-          "ontario": 619,
+          "ontario": 604,
           "louisville": 39,
           "phoenix": 25,
           "dallas": 60,
           "chicago": 0,
-          "total": 743,
+          "total": 728,
           "notes": ""
         },
         {
@@ -3553,12 +3553,12 @@
           "wattage": "270/340/400",
           "category": "Linear High Bay",
           "subcategory": "Twin Lens Linear High Bay",
-          "ontario": 255,
+          "ontario": 230,
           "louisville": 41,
           "phoenix": 15,
           "dallas": 95,
           "chicago": 0,
-          "total": 406,
+          "total": 381,
           "notes": ""
         },
         {
@@ -3651,12 +3651,12 @@
           "wattage": "100/120/150",
           "category": "Round High Bay",
           "subcategory": "RHB",
-          "ontario": 170,
+          "ontario": 167,
           "louisville": 102,
           "phoenix": 25,
           "dallas": 55,
           "chicago": 26,
-          "total": 378,
+          "total": 375,
           "notes": ""
         },
         {
@@ -3889,12 +3889,12 @@
           "wattage": "180/200/240",
           "category": "Round High Bay",
           "subcategory": "Economy RHB",
-          "ontario": 1032,
+          "ontario": 1020,
           "louisville": 1,
           "phoenix": 30,
           "dallas": 50,
           "chicago": 0,
-          "total": 1113,
+          "total": 1101,
           "notes": ""
         },
         {
@@ -4001,12 +4001,12 @@
           "wattage": "N/A",
           "category": "Round High Bay",
           "subcategory": "High Bay - Round Sensor Options",
-          "ontario": 284,
+          "ontario": 300,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 284,
+          "total": 300,
           "notes": ""
         },
         {
@@ -4029,12 +4029,12 @@
           "wattage": "N/A",
           "category": "Round High Bay",
           "subcategory": "High Bay - Round Sensor Options",
-          "ontario": 12,
+          "ontario": 14,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 12,
+          "total": 14,
           "notes": ""
         },
         {
@@ -4197,12 +4197,12 @@
           "wattage": "25/30/40",
           "category": "Flat Panel",
           "subcategory": "BLP9",
-          "ontario": 4905,
+          "ontario": 4833,
           "louisville": 102,
           "phoenix": 525,
           "dallas": 0,
           "chicago": 67,
-          "total": 5599,
+          "total": 5527,
           "notes": ""
         },
         {
@@ -4309,12 +4309,12 @@
           "wattage": "N/A",
           "category": "Flat Panel",
           "subcategory": "High Output",
-          "ontario": 346,
+          "ontario": 342,
           "louisville": 0,
           "phoenix": 14,
           "dallas": 0,
           "chicago": 0,
-          "total": 360,
+          "total": 356,
           "notes": ""
         },
         {
@@ -4463,12 +4463,12 @@
           "wattage": "N/A",
           "category": "Tenons",
           "subcategory": "WALL TENONS",
-          "ontario": 0,
+          "ontario": 3,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 13,
-          "total": 13,
+          "total": 16,
           "notes": ""
         },
         {
@@ -4547,12 +4547,12 @@
           "wattage": "N/A",
           "category": "Tenons",
           "subcategory": "VERTICAL ROUND TENON",
-          "ontario": 91,
+          "ontario": 87,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 8,
-          "total": 99,
+          "total": 95,
           "notes": ""
         },
         {
@@ -4561,12 +4561,12 @@
           "wattage": "N/A",
           "category": "Tenons",
           "subcategory": "VERTICAL ROUND TENON",
-          "ontario": 91,
+          "ontario": 87,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 8,
-          "total": 99,
+          "total": 95,
           "notes": ""
         },
         {
@@ -4883,12 +4883,12 @@
           "wattage": "25/30/40W",
           "category": "Strip Light",
           "subcategory": "LS1",
-          "ontario": 1568,
+          "ontario": 1521,
           "louisville": 183,
           "phoenix": 116,
           "dallas": 0,
           "chicago": 4,
-          "total": 1871,
+          "total": 1824,
           "notes": ""
         },
         {
@@ -4953,12 +4953,12 @@
           "wattage": "80/94/106/136W",
           "category": "Strip Light",
           "subcategory": "High Output",
-          "ontario": 1409,
+          "ontario": 1389,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 1409,
+          "total": 1389,
           "notes": ""
         },
         {
@@ -5093,12 +5093,12 @@
           "wattage": "25/30/35",
           "category": "Troffer",
           "subcategory": "2nd Gen Troffer",
-          "ontario": 246,
+          "ontario": 207,
           "louisville": 94,
           "phoenix": 99,
           "dallas": 48,
           "chicago": 0,
-          "total": 487,
+          "total": 448,
           "notes": ""
         },
         {
@@ -5248,11 +5248,11 @@
           "category": "Troffer",
           "subcategory": "Sensor Ready Troffer",
           "ontario": 244,
-          "louisville": 41,
+          "louisville": 33,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 20,
-          "total": 305,
+          "total": 297,
           "notes": ""
         },
         {
@@ -5331,12 +5331,12 @@
           "wattage": "N/A",
           "category": "Troffer",
           "subcategory": "Troffer Accessories",
-          "ontario": 346,
+          "ontario": 342,
           "louisville": 0,
           "phoenix": 14,
           "dallas": 0,
           "chicago": 0,
-          "total": 360,
+          "total": 356,
           "notes": ""
         },
         {
@@ -5373,12 +5373,12 @@
           "wattage": "18",
           "category": "Tube",
           "subcategory": "Hybrid Tube (Type A+B)",
-          "ontario": 11557,
+          "ontario": 11232,
           "louisville": 0,
           "phoenix": 25,
           "dallas": 0,
           "chicago": 0,
-          "total": 11582,
+          "total": 11257,
           "notes": ""
         },
         {
@@ -5445,10 +5445,10 @@
           "subcategory": "Vapor Tight",
           "ontario": 0,
           "louisville": 0,
-          "phoenix": 112,
+          "phoenix": 135,
           "dallas": 12,
           "chicago": 58,
-          "total": 182,
+          "total": 205,
           "notes": ""
         },
         {
@@ -5457,12 +5457,12 @@
           "wattage": "26/34/40",
           "category": "Vaportight",
           "subcategory": "Vapor Tight",
-          "ontario": 941,
+          "ontario": 946,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 941,
+          "total": 946,
           "notes": ""
         },
         {
@@ -5625,12 +5625,12 @@
           "wattage": "45/60/75W",
           "category": "Wall Pack",
           "subcategory": "Wall Pack",
-          "ontario": 204,
+          "ontario": 196,
           "louisville": 13,
           "phoenix": 29,
           "dallas": 0,
           "chicago": 0,
-          "total": 246,
+          "total": 238,
           "notes": ""
         },
         {
@@ -5639,12 +5639,12 @@
           "wattage": "80/100/120",
           "category": "Wall Pack",
           "subcategory": "Wall Pack",
-          "ontario": 265,
+          "ontario": 264,
           "louisville": 0,
           "phoenix": 13,
           "dallas": 0,
           "chicago": 0,
-          "total": 278,
+          "total": 277,
           "notes": ""
         },
         {
@@ -5656,9 +5656,9 @@
           "ontario": 173,
           "louisville": 1,
           "phoenix": 24,
-          "dallas": 23,
+          "dallas": 20,
           "chicago": 18,
-          "total": 239,
+          "total": 236,
           "notes": ""
         },
         {
@@ -5849,12 +5849,12 @@
           "wattage": "80/100/120",
           "category": "Wall Pack",
           "subcategory": "Beam Angle Adjustable",
-          "ontario": 163,
+          "ontario": 153,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 10,
           "chicago": 0,
-          "total": 173,
+          "total": 163,
           "notes": ""
         },
         {
@@ -5961,12 +5961,12 @@
           "wattage": "29/33/40",
           "category": "Wraparound",
           "subcategory": "Slim Wraparound",
-          "ontario": 721,
+          "ontario": 717,
           "louisville": 58,
           "phoenix": 0,
           "dallas": 94,
           "chicago": 0,
-          "total": 873,
+          "total": 869,
           "notes": ""
         },
         {
@@ -6003,12 +6003,12 @@
           "wattage": "1",
           "category": "Exit & Emergency",
           "subcategory": "Emergency Light",
-          "ontario": 338,
+          "ontario": 314,
           "louisville": 0,
           "phoenix": 109,
           "dallas": 0,
           "chicago": 0,
-          "total": 447,
+          "total": 423,
           "notes": ""
         },
         {
@@ -6045,12 +6045,12 @@
           "wattage": "3.5",
           "category": "Exit & Emergency",
           "subcategory": "Emergency Light",
-          "ontario": 79,
+          "ontario": 78,
           "louisville": 45,
           "phoenix": 47,
           "dallas": 24,
           "chicago": 21,
-          "total": 216,
+          "total": 215,
           "notes": ""
         },
         {
@@ -6076,9 +6076,9 @@
           "ontario": 369,
           "louisville": 22,
           "phoenix": 41,
-          "dallas": 13,
+          "dallas": 1,
           "chicago": 0,
-          "total": 445,
+          "total": 433,
           "notes": ""
         },
         {
@@ -6101,12 +6101,12 @@
           "wattage": "2.4",
           "category": "Exit & Emergency",
           "subcategory": "Emergency Light",
-          "ontario": 607,
+          "ontario": 605,
           "louisville": 28,
           "phoenix": 73,
           "dallas": 19,
           "chicago": 57,
-          "total": 784,
+          "total": 782,
           "notes": ""
         },
         {
@@ -6215,10 +6215,10 @@
           "subcategory": "Emergency Light",
           "ontario": 108,
           "louisville": 0,
-          "phoenix": 28,
+          "phoenix": 27,
           "dallas": 13,
           "chicago": 0,
-          "total": 149,
+          "total": 148,
           "notes": ""
         },
         {
@@ -6367,12 +6367,12 @@
           "wattage": "N/A",
           "category": "Controls",
           "subcategory": "TEELIO",
-          "ontario": 0,
+          "ontario": 5,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 1,
           "chicago": 0,
-          "total": 1,
+          "total": 6,
           "notes": ""
         },
         {
@@ -6479,12 +6479,12 @@
           "wattage": "N/A",
           "category": "Controls",
           "subcategory": "TEELIO",
-          "ontario": 168,
+          "ontario": 167,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 2,
           "chicago": 0,
-          "total": 170,
+          "total": 169,
           "notes": ""
         },
         {
@@ -6703,12 +6703,12 @@
           "wattage": "8",
           "category": "Accessories",
           "subcategory": "EM Battery",
-          "ontario": 283,
+          "ontario": 272,
           "louisville": 0,
           "phoenix": 42,
           "dallas": 0,
           "chicago": 0,
-          "total": 325,
+          "total": 314,
           "notes": ""
         },
         {
@@ -6955,12 +6955,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Motion Sensor",
-          "ontario": 284,
+          "ontario": 300,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 284,
+          "total": 300,
           "notes": ""
         },
         {
@@ -6997,12 +6997,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Motion Sensor",
-          "ontario": 12,
+          "ontario": 14,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 12,
+          "total": 14,
           "notes": ""
         },
         {
@@ -7011,12 +7011,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Motion Sensor",
-          "ontario": 54,
+          "ontario": 53,
           "louisville": 0,
           "phoenix": 1,
           "dallas": 0,
           "chicago": 4,
-          "total": 59,
+          "total": 58,
           "notes": ""
         },
         {
@@ -7039,12 +7039,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Motion Sensor",
-          "ontario": 616,
+          "ontario": 612,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 616,
+          "total": 612,
           "notes": ""
         },
         {
@@ -7081,12 +7081,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Motion Sensor",
-          "ontario": 1558,
+          "ontario": 1552,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 1558,
+          "total": 1552,
           "notes": ""
         },
         {
@@ -7179,12 +7179,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Shorting Cap",
-          "ontario": 2324,
+          "ontario": 2318,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 2324,
+          "total": 2318,
           "notes": ""
         },
         {
@@ -7193,12 +7193,12 @@
           "wattage": "N/A",
           "category": "Accessories",
           "subcategory": "Shorting Cap",
-          "ontario": 1412,
+          "ontario": 1406,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 1412,
+          "total": 1406,
           "notes": ""
         },
         {
