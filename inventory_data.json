@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T19:07:51.364643+00:00",
-  "updated_at_formatted": "December 24, 2026 at 02:07 PM EST",
+  "updated_at": "2026-12-25T18:55:35.264420+00:00",
+  "updated_at_formatted": "December 25, 2026 at 01:55 PM EST",
   "tabs": {
     "inventory": {
       "name": "Inventory List",
@@ -41,10 +41,10 @@
           "subcategory": "Area Light Fixtures",
           "ontario": 0,
           "louisville": 2,
-          "phoenix": 18,
+          "phoenix": 16,
           "dallas": 0,
           "chicago": 26,
-          "total": 46,
+          "total": 44,
           "notes": ""
         },
         {
@@ -209,10 +209,10 @@
           "subcategory": "Area Light Mounting",
           "ontario": 493,
           "louisville": 1,
-          "phoenix": 2,
+          "phoenix": 0,
           "dallas": 0,
           "chicago": 81,
-          "total": 577,
+          "total": 575,
           "notes": ""
         },
         {
@@ -291,12 +291,12 @@
           "wattage": "N/A",
           "category": "Area Light",
           "subcategory": "Area Light Mounting",
-          "ontario": 221,
+          "ontario": 217,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 44,
-          "total": 265,
+          "total": 261,
           "notes": ""
         },
         {
@@ -1789,12 +1789,12 @@
           "wattage": "8",
           "category": "Downlights",
           "subcategory": "Round Slim Downlight",
-          "ontario": 5182,
+          "ontario": 5038,
           "louisville": 38,
           "phoenix": 144,
           "dallas": 72,
           "chicago": 0,
-          "total": 5436,
+          "total": 5292,
           "notes": ""
         },
         {
@@ -2587,12 +2587,12 @@
           "wattage": "6/9/12",
           "category": "Downlights",
           "subcategory": "CDL3-Baffled",
-          "ontario": 177,
+          "ontario": 153,
           "louisville": 0,
           "phoenix": 149,
           "dallas": 0,
           "chicago": 0,
-          "total": 326,
+          "total": 302,
           "notes": ""
         },
         {
@@ -6759,12 +6759,12 @@
           "wattage": "8",
           "category": "Accessories",
           "subcategory": "EM Battery",
-          "ontario": 214,
+          "ontario": 215,
           "louisville": 0,
           "phoenix": 54,
           "dallas": 0,
           "chicago": 0,
-          "total": 268,
+          "total": 269,
           "notes": ""
         },
         {
